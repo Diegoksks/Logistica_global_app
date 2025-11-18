@@ -1,0 +1,132 @@
+[
+  {
+    "model": "transporte.vehiculo",
+    "pk": 1,
+    "fields": {
+      "tipo_transporte": "TERRESTRE",
+      "marca": "Toyota",
+      "modelo": "Hilux",
+      "placa": "ABC123",
+      "capacidad": 1000
+    }
+  },
+  {
+    "model": "transporte.vehiculo",
+    "pk": 2,
+    "fields": {
+      "tipo_transporte": "TERRESTRE",
+      "marca": "Mercedes-Benz",
+      "modelo": "Sprinter",
+      "placa": "XYZ456",
+      "capacidad": 1500
+    }
+  },
+  {
+    "model": "transporte.aeronave",
+    "pk": 1,
+    "fields": {
+      "tipo_aeronave": "Avión Carguero",
+      "marca": "Boeing",
+      "modelo": "747",
+      "capacidad": 7000
+    }
+  },
+  {
+    "model": "transporte.conductor",
+    "pk": 1,
+    "fields": {
+      "nombre": "Juan Pérez",
+      "licencia": "12345ABC",
+      "fecha_vencimiento_licencia": "2025-12-31"
+    }
+  },
+  {
+    "model": "transporte.conductor",
+    "pk": 2,
+    "fields": {
+      "nombre": "Carlos Gómez",
+      "licencia": "67890XYZ",
+      "fecha_vencimiento_licencia": "2024-06-15"
+    }
+  },
+  {
+    "model": "transporte.cliente",
+    "pk": 1,
+    "fields": {
+      "nombre": "Cliente A",
+      "direccion": "Calle 123, Santiago",
+      "telefono": "123456789"
+    }
+  },
+  {
+    "model": "transporte.cliente",
+    "pk": 2,
+    "fields": {
+      "nombre": "Cliente B",
+      "direccion": "Avenida 456, Valparaíso",
+      "telefono": "987654321"
+    }
+  },
+  {
+    "model": "transporte.ruta",
+    "pk": 1,
+    "fields": {
+      "origen": "Santiago",
+      "destino": "Valparaíso",
+      "tipo_transporte": "TERRESTRE"
+    }
+  },
+  {
+    "model": "transporte.ruta",
+    "pk": 2,
+    "fields": {
+      "origen": "Santiago",
+      "destino": "Temuco",
+      "tipo_transporte": "TERRESTRE"
+    }
+  },
+  {
+    "model": "transporte.despacho",
+    "pk": 1,
+    "fields": {
+      "vehiculo": 1,
+      "aeronave": null,
+      "conductor": 1,
+      "piloto": null,
+      "ruta": 1,
+      "fecha_despacho": "2025-11-20T10:00:00Z"
+    }
+  },
+  {
+    "model": "transporte.despacho",
+    "pk": 2,
+    "fields": {
+      "vehiculo": 2,
+      "aeronave": null,
+      "conductor": 2,
+      "piloto": null,
+      "ruta": 2,
+      "fecha_despacho": "2025-11-21T14:00:00Z"
+    }
+  },
+  {
+    "model": "transporte.carga",
+    "pk": 1,
+    "fields": {
+      "cliente": 1,
+      "peso": 500,
+      "tipo": "Electrodomésticos",
+      "valor": 1500
+    }
+  },
+  {
+    "model": "transporte.carga",
+    "pk": 2,
+    "fields": {
+      "cliente": 2,
+      "peso": 1200,
+      "tipo": "Ropa",
+      "valor": 3500
+    }
+  }
+]
